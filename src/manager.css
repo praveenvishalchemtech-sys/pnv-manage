@@ -1,0 +1,14 @@
+.manager-shell{max-width:1200px;margin:24px auto;padding:24px;color:#14243b;display:block;box-sizing:border-box}
+.manager-shell h1{font-size:28px;margin:0 0 24px}
+.manager-shell .manager-nav{position:static;width:auto;display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;background:#14243b;padding:12px;border-radius:12px;margin-bottom:20px}
+.manager-shell .manager-nav button{background:transparent;color:#e2e8f0;border:1px solid transparent;padding:12px 20px;font-weight:600;opacity:1;cursor:pointer}
+.manager-shell .manager-nav button.selected{background:#fff;color:#14243b}
+.manager-shell .panel{margin-top:20px;padding:24px;border-radius:16px;background:white;border:1px solid #dce4ee;box-shadow:0 4px 16px #14243b08}
+.manager-shell .panel[hidden]{display:none!important}
+.manager-shell .panel article{display:inline-block;vertical-align:top;width:calc(50% - 12px);box-sizing:border-box;margin:6px;padding:20px;background:#eff5fc;border:1px solid #dce4ee;border-radius:12px}
+.manager-shell form{display:flex;flex-wrap:wrap;align-items:end;gap:12px}
+.manager-shell label{display:flex;flex-direction:column;gap:6px;font-weight:600;margin:8px}
+.manager-shell input,.manager-shell select{min-height:42px;border:1px solid #cbd5e1;border-radius:8px;padding:8px;color:#14243b;background:white}
+.manager-shell button{min-height:40px;border-radius:8px;padding:8px 14px;cursor:pointer}
+.manager-shell form button{background:#174a86;color:white;border:0}
+@media(max-width:640px){.manager-shell{margin:0;padding:14px}.manager-shell .panel article{width:100%;margin:6px 0}.manager-shell .manager-nav button{flex:1;padding:10px}.manager-shell form label{width:100%;margin:0}.manager-shell .panel{padding:16px}}
